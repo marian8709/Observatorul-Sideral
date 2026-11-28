@@ -1,0 +1,6 @@
+{
+  "name": "Observatorul Sideral — Astrologie Siderală, Astronomie & Calendar 13 Luni",
+  "description": "Observator astronomic și astrologic sideral în timp real cu cele 13 constelații ale zodiacului (inclusiv Ophiuchus), calendar lunar de 28 de zile pe 13 luni de la 19.06.1990 și comparații istorice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
